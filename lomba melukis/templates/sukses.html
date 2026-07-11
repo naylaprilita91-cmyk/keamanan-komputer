@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pendaftaran Berhasil</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container success-container">
+
+    <div class="success-icon">
+        ✅
+    </div>
+
+    <h1>Pendaftaran Berhasil</h1>
+
+    <p class="deskripsi">
+        Selamat! Data Anda telah berhasil didaftarkan sebagai
+        peserta <strong>Lomba Melukis</strong>.
+    </p>
+
+    <div class="success-box">
+
+        <h3>🔒 Data Anda Telah Diamankan</h3>
+
+        <ul>
+
+            <li>✅ Password telah dienkripsi menggunakan <b>bcrypt</b>.</li>
+
+            <li>✅ Data terlindungi dari <b>SQL Injection</b>.</li>
+
+            <li>✅ Perlindungan terhadap <b>Cross Site Scripting (XSS)</b>.</li>
+
+            <li>✅ Perlindungan terhadap <b>Cross Site Request Forgery (CSRF)</b>.</li>
+
+            <li>✅ Perlindungan terhadap <b>Clickjacking</b>.</li>
+
+            <li>✅ Perlindungan terhadap <b>Session Hijacking</b>.</li>
+
+            <li>✅ Aktivitas pendaftaran telah dicatat pada sistem (Logging).</li>
+
+            <li>✅ Data berhasil disimpan ke database SQLite (<b>data.db</b>).</li>
+
+        </ul>
+
+    </div>
+
+    <div class="button-group">
+
+        <a href="{{ url_for('home') }}">
+            <button class="btn-home">
+                🏠 Kembali ke Beranda
+            </button>
+        </a>
+
+        <a href="{{ url_for('daftar') }}">
+            <button class="btn-daftar">
+                ➕ Daftar Peserta Lain
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <p>
+        © 2026 Sistem Keamanan Pendaftaran Lomba Melukis
+    </p>
+
+</footer>
+
+</body>
+
+</html>

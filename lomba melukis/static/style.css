@@ -1,0 +1,419 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    padding:20px;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+
+    max-width:650px;
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.2);
+
+}
+
+/* ===========================
+   JUDUL
+=========================== */
+
+h1{
+
+    color:#2c3e50;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    color:#34495e;
+
+    margin-bottom:15px;
+
+}
+
+h3{
+
+    color:#2c3e50;
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================
+   PARAGRAF
+=========================== */
+
+.deskripsi{
+
+    text-align:center;
+
+    color:#555;
+
+    line-height:1.6;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   LIST
+=========================== */
+
+ul{
+
+    margin-left:20px;
+
+    margin-bottom:20px;
+
+}
+
+ol{
+
+    margin-left:20px;
+
+    margin-bottom:20px;
+
+}
+
+li{
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+form{
+
+    margin-top:20px;
+
+}
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+    color:#2c3e50;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    margin-bottom:18px;
+
+    font-size:15px;
+
+    transition:0.3s;
+
+}
+
+input:focus{
+
+    border-color:#3498db;
+
+    outline:none;
+
+    box-shadow:0 0 8px rgba(52,152,219,0.4);
+
+}
+
+/* ===========================
+   PASSWORD INFO
+=========================== */
+
+.info-password{
+
+    display:block;
+
+    background:#ecf0f1;
+
+    padding:12px;
+
+    border-left:5px solid #3498db;
+
+    border-radius:5px;
+
+    font-size:14px;
+
+    color:#555;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    width:100%;
+
+    padding:14px;
+
+    background:#3498db;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background:#2980b9;
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================
+   LINK
+=========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:#3498db;
+
+}
+
+a:hover{
+
+    color:#1f6391;
+
+}
+
+/* ===========================
+   FLASH MESSAGE
+=========================== */
+
+.alert{
+
+    background:#ffe6e6;
+
+    border-left:5px solid red;
+
+    color:#b30000;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border-radius:8px;
+
+}
+
+/* ===========================
+   INFO BOX
+=========================== */
+
+.info{
+
+    background:#f8f9fa;
+
+    padding:20px;
+
+    border-left:5px solid #3498db;
+
+    border-radius:10px;
+
+    margin-top:20px;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================
+   BUTTON AREA
+=========================== */
+
+.button-area{
+
+    margin-top:25px;
+
+}
+
+/* ===========================
+   SUCCESS PAGE
+=========================== */
+
+.success-container{
+
+    text-align:center;
+
+}
+
+.success-icon{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+}
+
+.success-box{
+
+    margin-top:25px;
+
+    margin-bottom:30px;
+
+    text-align:left;
+
+    background:#f7fff8;
+
+    border-left:6px solid #27ae60;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+   BUTTON GROUP
+=========================== */
+
+.button-group{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.btn-home{
+
+    background:#27ae60;
+
+}
+
+.btn-home:hover{
+
+    background:#1f8a4d;
+
+}
+
+.btn-daftar{
+
+    background:#3498db;
+
+}
+
+.btn-daftar:hover{
+
+    background:#21618c;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:20px;
+
+    color:white;
+
+    text-align:center;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.container{
+
+    padding:20px;
+
+}
+
+.button-group{
+
+    flex-direction:column;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+}

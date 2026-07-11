@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistem Keamanan Pendaftaran Lomba Melukis</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎨 Sistem Keamanan Pendaftaran Lomba Melukis</h1>
+
+    <p class="deskripsi">
+        Selamat datang di website pendaftaran Lomba Melukis.
+        Sistem ini menerapkan berbagai mekanisme keamanan untuk
+        melindungi data peserta dari berbagai ancaman keamanan web.
+    </p>
+
+    <h2>🔒 Fitur Keamanan</h2>
+
+    <ul class="fitur">
+
+        <li>✅ Validasi Input</li>
+
+        <li>✅ Validasi Format Email</li>
+
+        <li>✅ Password Dienkripsi menggunakan <b>bcrypt</b></li>
+
+        <li>✅ Perlindungan SQL Injection</li>
+
+        <li>✅ Perlindungan Cross Site Scripting (XSS)</li>
+
+        <li>✅ Perlindungan Cross Site Request Forgery (CSRF)</li>
+
+        <li>✅ Perlindungan Clickjacking</li>
+
+        <li>✅ Perlindungan Session Hijacking</li>
+
+        <li>✅ Perlindungan Broken Authentication</li>
+
+        <li>✅ Pembatasan Request (Rate Limiting) untuk mencegah DDoS/Brute Force</li>
+
+        <li>✅ Security Headers Browser</li>
+
+        <li>✅ Logging Aktivitas Pendaftaran</li>
+
+    </ul>
+
+    <div class="info">
+
+        <h3>📌 Alur Sistem</h3>
+
+        <ol>
+
+            <li>Peserta mengisi formulir pendaftaran.</li>
+
+            <li>Server melakukan validasi data.</li>
+
+            <li>Password dienkripsi menggunakan bcrypt.</li>
+
+            <li>Data diperiksa agar email tidak duplikat.</li>
+
+            <li>Data disimpan dengan aman ke database SQLite.</li>
+
+            <li>Aktivitas pengguna dicatat pada file log.</li>
+
+        </ol>
+
+    </div>
+
+    <div class="button-area">
+
+        <a href="{{ url_for('daftar') }}">
+            <button class="btn">
+                Daftar Sekarang
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 Sistem Keamanan Pendaftaran Lomba Melukis
+
+</footer>
+
+</body>
+</html>

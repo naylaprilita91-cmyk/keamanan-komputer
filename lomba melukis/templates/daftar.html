@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Form Pendaftaran Lomba Melukis</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎨 Form Pendaftaran Peserta</h1>
+
+    <p class="deskripsi">
+        Silakan isi data diri Anda dengan benar.
+        Sistem akan memvalidasi setiap data yang dikirim
+        untuk menjaga keamanan informasi peserta.
+    </p>
+
+    <!-- Flash Message -->
+
+    {% with messages = get_flashed_messages() %}
+
+        {% if messages %}
+
+            <div class="alert">
+
+                {% for message in messages %}
+
+                    <p>{{ message }}</p>
+
+                {% endfor %}
+
+            </div>
+
+        {% endif %}
+
+    {% endwith %}
+
+    <form method="POST">
+
+        <!-- CSRF TOKEN -->
+
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label>Nama Lengkap</label>
+
+        <input
+            type="text"
+            name="nama"
+            placeholder="Masukkan nama lengkap"
+            maxlength="50"
+            minlength="3"
+            required>
+
+        <label>Email</label>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="contoh@email.com"
+            maxlength="100"
+            required>
+
+        <label>Password</label>
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Minimal 8 karakter"
+            minlength="8"
+            required>
+
+        <small class="info-password">
+            Password harus memiliki:
+            <br>
+            ✔ Minimal 8 karakter
+            <br>
+            ✔ Huruf besar
+            <br>
+            ✔ Huruf kecil
+            <br>
+            ✔ Angka
+            <br>
+            ✔ Simbol (@$!%*?&)
+        </small>
+
+        <button type="submit">
+            Daftar Sekarang
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="{{ url_for('home') }}">
+        ← Kembali ke Beranda
+    </a>
+
+</div>
+
+</body>
+
+</html>

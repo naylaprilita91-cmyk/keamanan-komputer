@@ -1,0 +1,47 @@
+2026-07-11 19:58:36,353 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 19:58:36,354 [33mPress CTRL+C to quit[0m
+2026-07-11 19:58:36,355  * Restarting with stat
+2026-07-11 19:58:36,987  * Debugger is active!
+2026-07-11 19:58:36,993  * Debugger PIN: 476-840-349
+2026-07-11 20:00:49,728 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:00:49,728 [33mPress CTRL+C to quit[0m
+2026-07-11 20:00:49,730  * Restarting with stat
+2026-07-11 20:00:50,357  * Debugger is active!
+2026-07-11 20:00:50,367  * Debugger PIN: 476-840-349
+2026-07-11 20:02:59,086 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:02:59,087 [33mPress CTRL+C to quit[0m
+2026-07-11 20:02:59,088  * Restarting with stat
+2026-07-11 20:02:59,764  * Debugger is active!
+2026-07-11 20:02:59,769  * Debugger PIN: 476-840-349
+2026-07-11 20:05:26,551  * Detected change in 'C:\\tugas semester IV\\tugas keamanan komputer\\lomba melukis\\app.py', reloading
+2026-07-11 20:05:26,563  * Detected change in 'C:\\tugas semester IV\\tugas keamanan komputer\\lomba melukis\\app.py', reloading
+2026-07-11 20:05:26,665  * Restarting with stat
+2026-07-11 20:05:26,670  * Restarting with stat
+2026-07-11 20:05:57,330 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:05:57,330 [33mPress CTRL+C to quit[0m
+2026-07-11 20:05:57,331  * Restarting with stat
+2026-07-11 20:05:58,106  * Debugger is active!
+2026-07-11 20:05:58,112  * Debugger PIN: 476-840-349
+2026-07-11 20:09:37,541  * Detected change in 'C:\\tugas semester IV\\tugas keamanan komputer\\lomba melukis\\app.py', reloading
+2026-07-11 20:09:37,633  * Restarting with stat
+2026-07-11 20:09:38,349  * Debugger is active!
+2026-07-11 20:09:38,352  * Debugger PIN: 476-840-349
+2026-07-11 20:09:48,823 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:09:48,823 [33mPress CTRL+C to quit[0m
+2026-07-11 20:10:08,724 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:10:08,724 [33mPress CTRL+C to quit[0m
+2026-07-11 20:11:27,473 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:11:27,474 [33mPress CTRL+C to quit[0m
+2026-07-11 20:17:34,700 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-11 20:17:34,700 [33mPress CTRL+C to quit[0m
+2026-07-11 20:17:34,701  * Restarting with stat
+2026-07-11 20:17:35,449  * Debugger is active!
+2026-07-11 20:17:35,455  * Debugger PIN: 476-840-349
